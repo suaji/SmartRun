@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delete Account - SmartRUN</title>
+<style>
+  :root {
+    --text: #1a1a1a;
+    --text-secondary: #555;
+    --accent: #d35400;
+    --border: #e5e5e5;
+    --bg: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.65;
+    margin: 0;
+    padding: 0;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  .updated { color: var(--text-secondary); font-size: 14px; margin-bottom: 40px; }
+  h2 {
+    font-size: 19px;
+    margin-top: 40px;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  p, li { font-size: 15px; }
+  ul, ol { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); }
+  .note {
+    background: #fff8f0;
+    border: 1px solid #ffe0c2;
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 13.5px;
+    color: #7a4a1a;
+    margin: 16px 0;
+  }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    font-size: 13px;
+    color: var(--text-secondary);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Delete your SmartRUN account</h1>
+  <p class="updated">App: SmartRUN (SmartRUN+) &middot; Last updated: December 1, 2026</p>
+
+  <p>
+    You can delete your SmartRUN account and the data linked to it at any time.
+    There are two ways to do this.
+  </p>
+
+  <h2>Option 1: Delete inside the app (fastest)</h2>
+  <ol>
+    <li>Open SmartRUN and sign in to the account you want to delete.</li>
+    <li>Go to <strong>Profile</strong> and tap <strong>Delete Account</strong>.</li>
+    <li>Confirm the deletion. For your security you will be asked to confirm
+        your identity again (enter your password, or sign in with Google).</li>
+  </ol>
+  <div class="note">
+    Deletion is permanent and cannot be undone.
+  </div>
+
+  <h2>Option 2: Request deletion by email</h2>
+  <p>
+    If you no longer have the app installed or cannot sign in, email us from the
+    address registered to your account:
+  </p>
+  <p>
+    <a href="mailto:dsuag@icloud.com?subject=SmartRUN%20account%20deletion%20request">dsuag@icloud.com</a>
+    &mdash; subject: <em>SmartRUN account deletion request</em>.
+  </p>
+  <p>
+    Include the email address you used to sign up (or the Google account email,
+    if you signed in with Google) so we can find your account. We may ask you to
+    confirm that you own the account before deleting it.
+  </p>
+
+  <h2>What is deleted</h2>
+  <ul>
+    <li>Your SmartRUN account (sign-in record in Firebase Authentication).</li>
+    <li>Your profile data stored in the cloud.</li>
+    <li>Your cloud-backed-up run history (distance, duration, pace and route for each run).</li>
+  </ul>
+
+  <h2>What may be kept</h2>
+  <ul>
+    <li>Anonymous crash and diagnostic reports (Firebase Crashlytics) may be retained for a limited period for debugging. They are not linked to your account profile.</li>
+    <li>A purchase of SmartRUN Pro is recorded by Google Play under your Google account. We cannot delete Google Play purchase records; they are managed by Google.</li>
+  </ul>
+
+  <h2>Data on your phone</h2>
+  <p>
+    Data stored only on your device is removed when you uninstall the app or clear
+    its storage in your device settings.
+  </p>
+
+  <h2>Padam akaun (Bahasa Malaysia)</h2>
+  <p>
+    Dalam app: <strong>Profile &gt; Delete Account</strong> dan sahkan. Jika anda tidak lagi
+    mempunyai app, e-mel <a href="mailto:dsuag@icloud.com?subject=SmartRUN%20account%20deletion%20request">dsuag@icloud.com</a>
+    dari alamat e-mel akaun anda. Akaun, profil awan dan sejarah larian yang disandarkan
+    akan dipadam secara kekal.
+  </p>
+
+  <p>See also our <a href="https://suaji.github.io/SmartRun/">Privacy Policy</a>.</p>
+
+  <footer>
+    &copy; 2026 SmartRUN. Training Powered by Ajie.AI. All rights reserved.
+  </footer>
+
+</div>
+</body>
+</html>
